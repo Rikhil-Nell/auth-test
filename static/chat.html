@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat — Auth Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body class="chat-page">
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>💬 Chats</h2>
+                <button id="new-chat-btn" class="icon-btn" title="New Chat">＋</button>
+            </div>
+            <div id="conversation-list" class="conversation-list">
+                <!-- Populated by JS -->
+            </div>
+            <div class="sidebar-footer">
+                <div id="user-info" class="user-info">
+                    <span id="user-email" class="user-email">Loading...</span>
+                </div>
+                <button id="logout-btn" class="logout-btn">Sign Out</button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">💭</div>
+                <h2>Start a conversation</h2>
+                <p>Click <strong>＋</strong> to create a new chat</p>
+            </div>
+
+            <div id="chat-area" class="chat-area" style="display: none;">
+                <div id="messages" class="messages">
+                    <!-- Populated by JS -->
+                </div>
+                <div class="input-area">
+                    <textarea id="message-input" placeholder="Type a message..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn" disabled>
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/chat.js"></script>
+</body>
+
+</html>
